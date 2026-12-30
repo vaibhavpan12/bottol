@@ -5,6 +5,7 @@ import { useNavigate, useSearchParams, useLocation, Link, NavLink } from "react-
 import useSlidingIndicator from "../hooks/useSlidingIndicator";
 import UserDrawer from "./UserDrawer";
 import useProducts, { getCategories } from "../hooks/useProducts";
+import logo  from "../assets/Logo.png";
 
 const ANNOUNCEMENTS = [
   "Free delivery on orders over ₹1499",
