@@ -80,10 +80,19 @@ export default function Navbar({ onLogin, setToast }) {
         <AnnouncementBar />
 
         <nav className="nav wrap">
-          <Link to="/" className="logo">
-            <span className="logo-mark">P</span>
+        <Link to="/" className="logo">
+            <span className="logo-image-frame">
+              <img
+                src={logo}
+                alt="Pivora logo"
+                width={48}
+                height={48}
+                className="logo-image"
+              />
+            </span>
             Pivora
           </Link>
+
 
           <form className="nav-search" onSubmit={handleSearch} role="search">
             <SearchIcon />
